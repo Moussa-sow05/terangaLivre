@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="referrer" content="no-referrer" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Maison Teranga — Livres Électroniques (PDF & EPUB)</title>
+<meta name="claude:search" content="Boutique en ligne d’e-books PDF et EPUB, avec catalogue, panier et commande par WhatsApp (Wave, Orange Money, carte). Inclut un espace administrateur pour gérer les livres et les commandes. Ressemble à une petite librairie numérique sénégalaise." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#f8f8f8;--surface:#fff;--ink:#242424;--soft:#5a5a5a;--line:#e1e1e1;--brand:#5c5ce0;--brand-ink:#fff;--head:#5c5ce0;--head-ink:#fff;--accent:#fec40a;--accent-ink:#242424;--danger:#d31510;--ok:#12805c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1b1b;--surface:#262626;--ink:#f1f1f1;--soft:#b3b3b3;--line:#3d3d3d;--brand:#8b8bf0;--brand-ink:#12123a;--head:#242424;--head-ink:#f1f1f1;--accent:#fec40a;--danger:#ff8a80;--ok:#6fdc99;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1b1b;--surface:#262626;--ink:#f1f1f1;--soft:#b3b3b3;--line:#3d3d3d;--brand:#8b8bf0;--brand-ink:#12123a;--head:#242424;--head-ink:#f1f1f1;--accent:#fec40a;--danger:#ff8a80;--ok:#6fdc99;color-scheme:dark}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+.hidden{display:none!important}
+header.site{position:sticky;top:0;z-index:20;background:var(--head);color:var(--head-ink)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 15px Fraunces,serif}
+.brand strong{display:block;font:700 17px Fraunces,serif}.brand span{font-size:12px;opacity:.8}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{border:0;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;background:var(--brand);color:var(--brand-ink)}
+.btn.accent{background:var(--accent);color:var(--accent-ink)}
+.btn.line{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+header .btn.line{border-color:rgba(255,255,255,.45);color:inherit}
+.btn.sm{padding:6px 12px;font-size:13px}.btn.danger{background:var(--danger);color:#fff}
+.badge{background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:0 7px;margin-left:6px;font-size:12px}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(34px,6vw,60px);max-width:14ch}
+.hero p{max-width:52ch;color:var(--soft);font-size:18px;margin:16px 0 24px}
+.section{padding:36px 0}
+.section h2{font-size:30px;margin-bottom:6px}.sub{color:var(--soft);margin:0 0 20px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tools input[type=search]{flex:1 1 220px}
+input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--surface)}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:99px;padding:6px 14px;cursor:pointer;font-weight:500}
+.chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.cover{aspect-ratio:3/4;padding:18px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.cover h3{font-size:22px}.cover small{opacity:.85}
+.cover.img{background-size:cover;background-position:center;background-repeat:no-repeat;padding:0}
+.card-body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{font-size:13px;color:var(--soft)}
+.price{font:700 20px Fraunces,serif;margin-top:auto}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-trigger{width:100%;text-align:left;background:none;border:0;padding:16px 0;font-weight:700;cursor:pointer;display:flex;justify-content:space-between}
+.faq-content{display:none;padding:0 0 16px;color:var(--soft)}.faq-item.open .faq-content{display:block}
+footer.site{background:var(--head);color:var(--head-ink);padding:28px 0;margin-top:30px}
+.footer-inner{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.footer-inner a,.footer-inner button{color:inherit}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:var(--surface);border-radius:12px;max-width:520px;width:100%;max-height:90vh;overflow:auto;padding:24px}
+.modal h2{margin-bottom:10px}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--surface);z-index:41;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);box-shadow:-8px 0 30px rgba(0,0,0,.3)}
+.drawer>header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+#cart-body{flex:1;overflow:auto;padding:16px 20px}
+.drawer-footer{padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:10px}
+.line-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;gap:8px;align-items:center}.qty button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:none;cursor:pointer}
+.total{display:flex;justify-content:space-between;font:700 20px Fraunces,serif}
+label{font-size:13px;font-weight:700;display:block;margin-bottom:3px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+.tabs{display:flex;gap:8px;margin:18px 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface)}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.err{color:var(--danger);font-size:13px;min-height:18px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+
+<div id="store">
+<header class="site">
+  <div class="container header-inner">
+    <a href="#accueil" class="brand"><div class="mark">MT</div><div><strong>Maison Teranga</strong><span>Librairie d’e-books PDF & EPUB</span></div></a>
+    <div class="actions">
+      <button class="btn line sm" id="currency-btn" type="button" aria-label="Changer de devise">FCFA</button>
+      <button class="btn line sm" id="admin-btn" type="button">Espace pro</button>
+      <button class="btn accent sm" id="cart-btn" type="button">Panier<span class="badge" id="cart-badge">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero container" id="accueil">
+  <h1>Des livres qui vous font grandir</h1>
+  <p>Des e-books sur tous les sujets, livrés en PDF et EPUB sur WhatsApp après votre paiement par Wave, Orange Money ou carte.</p>
+  <a href="#catalogue" class="btn accent" style="text-decoration:none;display:inline-block">Voir le catalogue</a>
+</section>
+
+<section class="section container" id="catalogue">
+  <h2>Catalogue</h2>
+  <p class="sub">Lisez un extrait avant d’acheter.</p>
+  <div class="tools">
+    <input type="search" id="search" placeholder="Rechercher un titre ou un auteur" aria-label="Rechercher" />
+  </div>
+  <div class="tools" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="section container" id="faq">
+  <h2>Questions fréquentes</h2>
+  <div style="margin-top:12px">
+    <div class="faq-item"><button type="button" class="faq-trigger"><span>Comment payer avec Wave ou Orange Money ?</span><span>+</span></button><div class="faq-content">Ajoutez vos e-books au panier, renseignez votre nom, e-mail et numéro WhatsApp, puis sélectionnez Wave ou Orange Money (ou Carte bancaire). La commande est ensuite transmise directement sur WhatsApp pour finaliser le paiement.</div></div>
+    <div class="faq-item"><button type="button" class="faq-trigger"><span>Dans quels formats sont les livres ?</span><span>+</span></button><div class="faq-content">Chaque e-book est fourni en PDF et en EPUB, lisibles sur téléphone, tablette, liseuse et ordinateur.</div></div>
+    <div class="faq-item"><button type="button" class="faq-trigger"><span>Quand reçois-je mes fichiers ?</span><span>+</span></button><div class="faq-content">Dès que le paiement est confirmé par le vendeur sur WhatsApp, vous recevez vos fichiers dans la même conversation.</div></div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="container footer-inner">
+  <div><strong class="serif" style="font-size:18px">Maison Teranga</strong><div style="font-size:12px;opacity:.75">© 2026 — Librairie de livres électroniques (PDF & EPUB)</div></div>
+  <a href="#catalogue">Catalogue</a><a href="#faq">FAQ</a>
+</div></footer>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dash" class="hidden">
+  <header class="site"><div class="container header-inner">
+    <div class="brand"><div class="mark">MT</div><div><strong id="dash-title">Administration</strong><span id="dash-role"></span></div></div>
+    <div class="actions"><button class="btn line sm" id="back-btn" type="button">Retour à la boutique</button><button class="btn accent sm" id="logout-btn" type="button">Se déconnecter</button></div>
+  </div></header>
+  <div class="container">
+    <div class="tabs" id="dash-tabs">
+      <button class="chip on" data-tab="catalog" type="button">Catalogue</button>
+      <button class="chip" data-tab="orders" type="button">Commandes</button>
+      <button class="chip" data-tab="settings" type="button">Réglages</button>
+    </div>
+    <div id="tab-catalog">
+      <form id="book-form" class="card" style="padding:16px;margin-bottom:20px">
+        <h3 style="margin-bottom:12px">Ajouter un e-book</h3>
+        <div class="form-grid">
+          <div><label for="b-title">Titre *</label><input id="b-title" required /></div>
+          <div><label for="b-author">Auteur *</label><input id="b-author" required /></div>
+          <div><label for="b-cat">Catégorie *</label><input id="b-cat" required placeholder="ex. Mindset" /></div>
+          <div><label for="b-fcfa">Prix en FCFA *</label><input id="b-fcfa" type="number" min="0" required /></div>
+          <div><label for="b-eur">Prix en € *</label><input id="b-eur" type="number" min="0" step="0.01" required /></div>
+          <div><label for="b-img">Page de couverture (image)</label><input id="b-img" type="file" accept="image/*" /><div class="meta" id="b-img-info">Facultatif. Sans image, une couverture colorée est créée.</div></div>
+        </div>
+        <label for="b-ex">Extrait</label><textarea id="b-ex" rows="3"></textarea>
+        <button class="btn accent" style="margin-top:12px" type="submit">Ajouter au catalogue</button>
+      </form>
+      <div style="margin-bottom:12px"><button class="btn line sm" id="export-btn" type="button">Télécharger le catalogue (JSON)</button></div>
+      <div class="scroll"><table><thead><tr><th>Titre</th><th>Catégorie</th><th>Prix</th><th></th></tr></thead><tbody id="book-rows"></tbody></table></div>
+    </div>
+    <div id="tab-orders" class="hidden">
+      <div style="margin-bottom:12px"><button class="btn sm" id="csv-btn" type="button">Exporter en CSV</button></div>
+      <div class="scroll"><table><thead><tr><th>Réf.</th><th>Client</th><th>Livres</th><th>Total</th><th>Statut</th></tr></thead><tbody id="order-rows"></tbody></table></div>
+    </div>
+    <div id="tab-settings" class="hidden">
+      <form id="wa-form" class="card" style="padding:16px;max-width:420px">
+        <label for="wa-num">Numéro WhatsApp du vendeur (avec indicatif)</label>
+        <input id="wa-num" inputmode="numeric" required />
+        <button class="btn accent" style="margin-top:12px" type="submit">Enregistrer le numéro</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- LOGIN -->
+<div class="overlay hidden" id="login-ov"><form class="modal" id="login-form">
+  <h2>Espace professionnel</h2>
+  <p class="sub">Connexion pour l’administrateur ou le consultant.</p>
+  <label for="l-user">Identifiant</label><input id="l-user" autocomplete="username" required />
+  <label for="l-pass" style="margin-top:10px">Mot de passe</label><input id="l-pass" type="password" autocomplete="current-password" required />
+  <div class="err" id="login-err"></div>
+  <div class="row"><button type="button" class="btn line" data-close="login-ov">Annuler</button><button class="btn accent" type="submit">Se connecter</button></div>
+</form></div>
+
+<!-- EXCERPT -->
+<div class="overlay hidden" id="ex-ov"><div class="modal">
+  <h2 id="ex-title"></h2><div class="meta" id="ex-meta"></div>
+  <p id="ex-text" style="margin:14px 0"></p>
+  <div class="row"><button class="btn line" data-close="ex-ov" type="button">Fermer</button><button class="btn accent" id="ex-add" type="button">Ajouter au panier</button></div>
+</div></div>
+
+<!-- CONFIRM -->
+<div class="overlay hidden" id="ok-ov"><div class="modal">
+  <h2>Dernière étape : finalisez votre commande</h2>
+  <p>Votre référence est <strong id="ok-ref"></strong>. Envoyez le message prérempli sur WhatsApp pour payer et recevoir vos fichiers. S’il ne s’ouvre pas tout seul, appuyez sur « Finaliser sur WhatsApp ».</p>
+  <div class="row"><button class="btn line" data-close="ok-ov" type="button">Fermer</button><a class="btn accent" id="ok-link" target="_blank" rel="noopener" style="text-align:center;text-decoration:none">Finaliser sur WhatsApp</a></div>
+</div></div>
+
+<!-- CART -->
+<div class="overlay hidden" id="cart-ov" style="justify-content:flex-end;padding:0">
+<aside class="drawer" role="dialog" aria-label="Panier">
+  <header><h2 style="font-size:22px">Finalisez votre commande</h2><button class="btn line sm" id="cart-close" type="button">Continuer mes achats</button></header>
+  <div id="cart-body"></div>
+  <form id="checkout" class="drawer-footer">
+    <div class="form-grid" style="margin:0;grid-template-columns:1fr">
+      <div><label for="c-name">Prénom & nom *</label><input id="c-name" required maxlength="80" autocomplete="name" /></div>
+      <div><label for="c-email">E-mail *</label><input id="c-email" type="email" required maxlength="120" autocomplete="email" /></div>
+      <div><label for="c-phone">Numéro WhatsApp *</label><input id="c-phone" type="tel" required maxlength="20" pattern="[0-9+ ()\-]{8,20}" title="Numéro avec indicatif, ex. +221 77 000 00 00" autocomplete="tel" /></div>
+      <div><label for="c-pay">Paiement</label><select id="c-pay"><option>Wave</option><option>Orange Money</option><option>Carte bancaire</option></select></div>
+    </div>
+    <div class="total"><span>Total</span><span id="cart-total">0 FCFA</span></div>
+    <button class="btn accent" type="submit">Valider et envoyer sur WhatsApp</button>
+  </form>
+</aside></div>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+const K={books:'mt_books_v1',orders:'mt_orders_v1',cart:'mt_cart_v1',session:'mt_session_v1',wa:'mt_wa_v1'};
+const USERS={admin:{pass:'Azerty12_.',role:'admin'}};
+const DEFAULT_WA='221772622040';
+const COLORS=['#5c5ce0','#242424','#c9252d','#0d66d0','#12805c','#9a4d00'];
+const DEFAULT_BOOKS=[
+{id:'b1',title:'Le Pouvoir de la Discipline',author:'A. Diop',cat:'Productivité',fcfa:3500,eur:5.5,ex:'La motivation va et vient. La discipline reste. Dans ce chapitre, vous construisez une routine matinale de vingt minutes que vous pouvez tenir même les jours difficiles.'},
+{id:'b2',title:'Confiance en Soi, Mode d’Emploi',author:'F. Ndiaye',cat:'Mindset',fcfa:4000,eur:6.1,ex:'La confiance ne se décrète pas, elle se prouve. Chaque petite promesse tenue envers vous-même ajoute une preuve à votre dossier intérieur.'},
+{id:'b3',title:'Gérer son Argent Simplement',author:'M. Sow',cat:'Finances',fcfa:5000,eur:7.6,ex:'Avant d’épargner, il faut savoir où part chaque franc. Commencez par noter vos dépenses pendant sept jours, sans rien changer.'},
+{id:'b4',title:'Dormir, Respirer, Avancer',author:'K. Fall',cat:'Bien-être',fcfa:3000,eur:4.6,ex:'Un sommeil régulier change l’humeur, l’énergie et les décisions. Voici une routine du soir en cinq gestes.'},
+{id:'b5',title:'Parler en Public sans Trembler',author:'S. Ba',cat:'Communication',fcfa:4500,eur:6.9,ex:'Le trac est de l’énergie mal dirigée. Apprenez à la canaliser avec trois exercices de respiration et une structure de discours simple.'},
+{id:'b6',title:'Atteindre ses Objectifs en 90 Jours',author:'A. Diop',cat:'Productivité',fcfa:3800,eur:5.8,ex:'Un objectif sans date est un souhait. Découpez votre année en trimestres et choisissez un seul résultat à atteindre.'}];
+
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const $=id=>document.getElementById(id);
+
+let books=load(K.books,null)||DEFAULT_BOOKS, orders=load(K.orders,[]), session=load(K.session,null), wa=load(K.wa,DEFAULT_WA);
+let cart=load(K.cart,[]);
+/* Le panier vient du navigateur : prix et titres sont toujours relus depuis le catalogue */
+cart=(Array.isArray(cart)?cart:[]).map(i=>{const b=books.find(x=>x.id===(i&&i.id));return b?{id:b.id,title:b.title,fcfa:b.fcfa,eur:b.eur,qty:Math.min(20,Math.max(1,parseInt(i.qty,10)||1))}:null}).filter(Boolean);
+const clean=v=>String(v).replace(/[\u0000-\u001f\u007f]/g,' ').trim().slice(0,120);
+let cur='FCFA', cat='Toutes', q='', exBook=null;
+
+function price(f,e){return cur==='FCFA'?f.toLocaleString('fr-FR')+' FCFA':e.toFixed(2).replace('.',',')+' €'}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)}
+function open(id){$(id).classList.remove('hidden')}
+function close(id){$(id).classList.add('hidden')}
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>close(b.dataset.close)));
+
+/* Catalogue */
+function renderCatalog(){
+  const cats=['Toutes',...new Set(books.map(b=>b.cat))];
+  $('chips').innerHTML=cats.map(c=>`<button type="button" class="chip${c===cat?' on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+  const list=books.filter(b=>(cat==='Toutes'||b.cat===cat)&&(b.title+' '+b.author).toLowerCase().includes(q.toLowerCase()));
+  $('grid').innerHTML=list.length?list.map(b=>{
+    const i=books.indexOf(b);
+    return `<article class="card">${b.img&&String(b.img).startsWith('data:image/')?`<div class="cover img" role="img" aria-label="Couverture de ${esc(b.title)}" style="background-image:url('${b.img}')"></div>`:`<div class="cover" style="background:${COLORS[i%COLORS.length]}"><small>${esc(b.cat)}</small><h3>${esc(b.title)}</h3><small>${esc(b.author)}</small></div>`}
+    <div class="card-body"><div class="meta">PDF + EPUB</div><div class="price">${price(b.fcfa,b.eur)}</div>
+    <div class="row"><button class="btn line sm" data-ex="${esc(b.id)}" type="button">Extrait</button><button class="btn sm" data-add="${esc(b.id)}" type="button">Ajouter</button></div></div></article>`}).join(''):'<p class="sub">Aucun livre ne correspond. Essayez un autre mot ou une autre catégorie.</p>';
+}
+$('chips').addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(c){cat=c.dataset.cat;renderCatalog()}});
+$('search').addEventListener('input',e=>{q=e.target.value;renderCatalog()});
+$('grid').addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]'),x=e.target.closest('[data-ex]');
+  if(a)addToCart(a.dataset.add);
+  if(x){exBook=books.find(b=>b.id===x.dataset.ex);if(!exBook)return;
+    $('ex-title').textContent=exBook.title;$('ex-meta').textContent=exBook.author+' — '+exBook.cat;
+    $('ex-text').textContent=exBook.ex||'Extrait bientôt disponible.';open('ex-ov')}
+});
+$('ex-add').addEventListener('click',()=>{if(exBook)addToCart(exBook.id);close('ex-ov')});
+$('currency-btn').addEventListener('click',()=>{cur=cur==='FCFA'?'EUR':'FCFA';$('currency-btn').textContent=cur==='FCFA'?'FCFA':'EUR';renderCatalog();renderCart()});
+document.querySelectorAll('.faq-trigger').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement;it.classList.toggle('open');b.lastElementChild.textContent=it.classList.contains('open')?'−':'+'}));
+
+/* Panier */
+function addToCart(id){
+  const b=books.find(x=>x.id===id);if(!b)return;
+  const it=cart.find(i=>i.id===id);
+  if(it)it.qty++;else cart.push({id,title:b.title,fcfa:b.fcfa,eur:b.eur,qty:1});
+  save(K.cart,cart);renderCart();open('cart-ov')
+}
+function renderCart(){
+  $('cart-badge').textContent=cart.reduce((s,i)=>s+i.qty,0);
+  $('cart-body').innerHTML=cart.length?cart.map(i=>`<div class="line-item"><div><strong>${esc(i.title)}</strong><div class="meta">${price(i.fcfa,i.eur)}</div></div><div class="qty"><button data-dec="${esc(i.id)}" type="button" aria-label="Retirer un">−</button>${i.qty}<button data-inc="${esc(i.id)}" type="button" aria-label="Ajouter un">+</button></div></div>`).join(''):'<p class="sub">Votre panier est vide. Choisissez un livre dans le catalogue.</p>';
+  const f=cart.reduce((s,i)=>s+i.fcfa*i.qty,0),e=cart.reduce((s,i)=>s+i.eur*i.qty,0);
+  $('cart-total').textContent=price(f,e);
+}
+$('cart-body').addEventListener('click',e=>{
+  const inc=e.target.closest('[data-inc]'),dec=e.target.closest('[data-dec]');
+  if(inc){const i=cart.find(x=>x.id===inc.dataset.inc);if(i)i.qty++}
+  if(dec){const n=cart.findIndex(x=>x.id===dec.dataset.dec);if(n>-1&&--cart[n].qty<=0)cart.splice(n,1)}
+  save(K.cart,cart);renderCart()
+});
+$('cart-btn').addEventListener('click',()=>open('cart-ov'));
+$('cart-close').addEventListener('click',()=>close('cart-ov'));
+$('cart-ov').addEventListener('click',e=>{if(e.target.id==='cart-ov')close('cart-ov')});
+
+$('checkout').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!cart.length){toast('Votre panier est vide');return}
+  const name=clean($('c-name').value),email=clean($('c-email').value),phone=clean($('c-phone').value),pay=['Wave','Orange Money','Carte bancaire'].includes($('c-pay').value)?$('c-pay').value:'Wave';
+  const tf=cart.reduce((s,i)=>s+i.fcfa*i.qty,0),te=Number(cart.reduce((s,i)=>s+i.eur*i.qty,0).toFixed(2));
+  const id='CMD-'+Date.now(),now=new Date();
+  orders.unshift({id,date:now.toLocaleDateString('fr-FR')+' '+now.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}),name,email,phone,items:cart.map(i=>i.qty+'x '+i.title).join(', '),tf,te,pay,status:'EN ATTENTE'});
+  save(K.orders,orders);
+  const msg=['Bonjour Maison Teranga,','Je souhaite valider ma commande de livres électroniques (PDF/EPUB) :','','Référence : '+id,'Client : '+name,'Contact : '+email+' / '+phone,'','E-books :',...cart.map(i=>'- '+i.qty+'x '+i.title),'','Total : '+price(tf,te),'Moyen de paiement : '+pay,'','Merci de me confirmer les instructions pour finaliser le paiement et recevoir mes fichiers.'].join('\n');
+  const num=String(wa||DEFAULT_WA).replace(/\D/g,'')||DEFAULT_WA;
+  const url='https://wa.me/'+num+'?text='+encodeURIComponent(msg);
+  cart=[];save(K.cart,cart);e.target.reset();renderCart();close('cart-ov');
+  $('ok-ref').textContent=id;$('ok-link').href=url;open('ok-ov');
+  window.open(url,'_blank','noopener,noreferrer');
+});
+
+/* Session & tableau de bord */
+function applySession(){
+  if(session&&session.role!=='admin'){session=null;save(K.session,null)}
+  const logged=!!session;
+  $('admin-btn').textContent=logged?'Mon espace':'Espace pro';
+  if(logged&&session.view==='dash'){
+    $('store').classList.add('hidden');$('dash').classList.remove('hidden');
+    const adm=session.role==='admin';
+    $('dash-title').textContent=adm?'Administration — Maison Teranga':'Gestion éditoriale';
+    $('dash-role').textContent=adm?'Espace administrateur':'Espace consultant (accès limité)';
+    document.querySelectorAll('#dash-tabs [data-tab="orders"],#dash-tabs [data-tab="settings"]').forEach(b=>b.classList.toggle('hidden',!adm));
+    if(!adm)showTab('catalog');
+    renderDash();
+  }else{$('store').classList.remove('hidden');$('dash').classList.add('hidden')}
+}
+$('admin-btn').addEventListener('click',()=>{
+  if(session){session.view='dash';save(K.session,session);applySession()}else{$('login-err').textContent='';open('login-ov')}
+});
+$('login-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const u=USERS[$('l-user').value.trim().toLowerCase()];
+  if(!u||u.pass!==$('l-pass').value){$('login-err').textContent='Identifiant ou mot de passe incorrect.';return}
+  session={role:u.role,view:'dash'};save(K.session,session);e.target.reset();close('login-ov');applySession()
+});
+$('back-btn').addEventListener('click',()=>{session.view='store';save(K.session,session);applySession();renderCatalog()});
+$('logout-btn').addEventListener('click',()=>{session=null;save(K.session,null);applySession();toast('Déconnecté')});
+function showTab(t){
+  ['catalog','orders','settings'].forEach(n=>$('tab-'+n).classList.toggle('hidden',n!==t));
+  document.querySelectorAll('#dash-tabs .chip').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
+}
+$('dash-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b)showTab(b.dataset.tab)});
+
+function renderDash(){
+  $('book-rows').innerHTML=books.map(b=>`<tr><td>${b.img&&String(b.img).startsWith('data:image/')?`<img src="${b.img}" alt="" style="width:36px;height:48px;object-fit:cover;border-radius:3px;float:left;margin-right:8px">`:''}${esc(b.title)}<div class="meta">${esc(b.author)}</div></td><td>${esc(b.cat)}</td><td>${b.fcfa.toLocaleString('fr-FR')} FCFA<div class="meta">${b.eur.toFixed(2)} €</div></td><td><button class="btn danger sm" data-del="${esc(b.id)}" type="button">Supprimer</button></td></tr>`).join('');
+  $('order-rows').innerHTML=orders.length?orders.map(o=>`<tr><td>${esc(o.id)}<div class="meta">${esc(o.date)}</div></td><td>${esc(o.name)}<div class="meta">${esc(o.email)}<br>${esc(o.phone)}</div></td><td>${esc(o.items)}<div class="meta">${esc(o.pay)}</div></td><td>${o.tf.toLocaleString('fr-FR')} FCFA</td><td><select data-st="${esc(o.id)}" aria-label="Statut">${['EN ATTENTE','PAYÉE','LIVRÉE','ANNULÉE'].map(s=>`<option${s===o.status?' selected':''}>${s}</option>`).join('')}</select></td></tr>`).join(''):'<tr><td colspan="5">Aucune commande pour le moment.</td></tr>';
+  $('wa-num').value=wa;
+}
+let newCover=null;
+$('b-img').addEventListener('change',e=>{
+  const f=e.target.files[0];newCover=null;
+  if(!f)return;
+  if(!f.type.startsWith('image/')){toast('Choisissez un fichier image');e.target.value='';return}
+  const r=new FileReader();
+  r.onload=()=>{const im=new Image();
+    im.onload=()=>{const s=Math.min(1,600/im.width),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);newCover=c.toDataURL('image/jpeg',0.82);$('b-img-info').textContent='Image prête : '+f.name};
+    im.onerror=()=>{toast('Image illisible, essayez un autre fichier')};
+    im.src=r.result};
+  r.readAsDataURL(f)
+});
+$('book-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  books.push({id:'b'+Date.now(),title:$('b-title').value.trim(),author:$('b-author').value.trim(),cat:$('b-cat').value.trim(),fcfa:Number($('b-fcfa').value),eur:Number($('b-eur').value),ex:$('b-ex').value.trim(),img:newCover});newCover=null;$('b-img-info').textContent='Facultatif. Sans image, une couverture colorée est créée.';
+  save(K.books,books);e.target.reset();renderDash();toast('Livre ajouté')
+});
+$('book-rows').addEventListener('click',e=>{
+  const d=e.target.closest('[data-del]');if(!d)return;
+  const b=books.find(x=>x.id===d.dataset.del);
+  if(b&&d.dataset.sure!=='1'){d.dataset.sure='1';d.textContent='Confirmer ?';return}
+  books=books.filter(x=>x.id!==d.dataset.del);save(K.books,books);renderDash();toast('Livre supprimé')
+});
+$('order-rows').addEventListener('change',e=>{
+  const s=e.target.closest('[data-st]');if(!s)return;
+  const o=orders.find(x=>x.id===s.dataset.st);if(o){o.status=s.value;save(K.orders,orders);toast('Statut mis à jour')}
+});
+$('wa-form').addEventListener('submit',e=>{
+  e.preventDefault();const n=$('wa-num').value.replace(/\D/g,'');
+  if(!n){toast('Numéro invalide');return}
+  wa=n;save(K.wa,wa);toast('Numéro enregistré')
+});
+function dl(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()}
+$('export-btn').addEventListener('click',()=>{dl('catalogue-maison-teranga.json',JSON.stringify(books.map(b=>({title:b.title,author:b.author,cat:b.cat,fcfa:b.fcfa,eur:b.eur,ex:b.ex,hasCover:!!b.img})),null,2),'application/json');toast('Catalogue téléchargé')});
+$('csv-btn').addEventListener('click',()=>{
+  const cell=v=>'"'+String(v).replace(/"/g,'""')+'"';
+  const rows=[['Référence','Date','Client','E-mail','Téléphone','Livres','Total FCFA','Total EUR','Paiement','Statut'],...orders.map(o=>[o.id,o.date,o.name,o.email,o.phone,o.items,o.tf,o.te,o.pay,o.status])];
+  dl('commandes-maison-teranga.csv','\ufeff'+rows.map(r=>r.map(cell).join(';')).join('\n'),'text/csv;charset=utf-8');
+  toast('Export CSV prêt')
+});
+
+try{renderCatalog();renderCart();applySession()}catch(err){console.error('Erreur d’initialisation :',err)}
+})();
+</script>
+</body>
+</html>
